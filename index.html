@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giới thiệu - Lan Huong Nguyen</title>
+    <!-- Favicon -->
+    <link rel="icon" href="https://mimibeoxu.com/wp-content/uploads/2024/07/mimibeoxu-color-circle-logo.png"
+        type="image/png" />
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* Gradient nền đậm chuyển động */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #ff3399, #33cc66, #3399ff, #9966ff, #ff6600);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            z-index: -2;
+        }
+
+        @keyframes gradientBG {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        /* Bong bóng */
+        .bubbles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .bubble {
+            position: absolute;
+            bottom: -120px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.35);
+            animation: rise linear infinite;
+        }
+
+        @keyframes rise {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-120vh) scale(1.5);
+                opacity: 0;
+            }
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px 40px;
+            position: relative;
+            z-index: 2;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+            animation: fadeInDown 1.5s ease;
+        }
+
+        header h1 {
+            font-size: 2.6rem;
+            margin-bottom: 20px;
+        }
+
+        header img.gif {
+            display: block;
+            margin: 25px auto;
+            max-width: 300px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            animation: fadeIn 2s ease;
+        }
+
+        main {
+            padding: 40px 20px 80px;
+            max-width: 850px;
+            margin: auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        section {
+            margin-bottom: 40px;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 18px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        section h2 {
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            color: #ff4d88;
+        }
+
+        section p {
+            font-size: 1.1em;
+            line-height: 1.7;
+        }
+
+        .button-link {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 12px 28px;
+            background: linear-gradient(45deg, #ff4b2b, #ff416c);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        .button-link:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Hiệu ứng */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(255, 65, 108, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(255, 65, 108, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(255, 65, 108, 0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Background bubbles -->
+    <div class="bubbles"></div>
+
+    <header>
+        <h1>Xin chào, tôi là <strong>Lan Huong Nguyen</strong></h1>
+        <p>
+            <img src="https://flagcdn.com/w20/vn.png" alt="VN Flag" />
+            Đến từ Việt Nam – vùng đất của phở, cà phê và những con người yêu nước thân thiện.
+        </p>
+        <img class="gif" src="https://i.pinimg.com/originals/bb/c4/68/bbc468a8a70dd0c95f967bfd0c0d67c1.gif"
+            alt="Xin chào GIF" />
+    </header>
+
+    <main>
+        <section>
+            <p>🍁 A pice developer from Vietnam ♥️</p>
+        </section>
+
+        <section>
+            <h2>Cung xử nữ</h2>
+            <p>Nghĩa là vừa cầu toàn vừa khó tính… với bản thân thôi chứ với người khác thì dễ dãi lắm 🤭.</p>
+        </section>
+
+        <section>
+            <h2>Sở thích</h2>
+            <p>Yêu màu xanh lá, nhưng ghét màu trà xanh – không phải vì không đẹp, mà vì nó “đậm đà bản sắc… Tuesday”.
+            </p>
+        </section>
+
+        <section>
+            <h2>Màu sắc & Tính cách</h2>
+            <p>Tôi yêu màu hồng 🌸, nhưng lại cực kỳ ghét sự giả dối – ai màu hồng mà sống giả dối thì out nhé!</p>
+        </section>
+
+        <section>
+            <h2>Mèo & Dị ứng</h2>
+            <p>Tôi là con sen mèo trong mơ, nhưng thực tế thì không ai cho nuôi vì tôi bị… viêm mũi dị ứng 🐱🤧. Thế nên
+                hiện
+                tại chỉ có thể “nuôi mèo online”.</p>
+        </section>
+
+        <section>
+            <h2>Hiện trạng</h2>
+            <p>Thiếu việc làm (ưu tiên việc nhẹ lương cao nha 🤑). Ai có nhu cầu làm website, blog, cửa hàng online thì
+                alo
+                tôi ngay qua email:
+                <a href="mailto:meoomimi.03@gmail.com">meoomimi.03@gmail.com</a> 💻.
+            </p>
+        </section>
+
+        <section>
+            <h2>Blog & YouTube</h2>
+            <p>Tôi đang sở hữu một blog tên là <a href="https://mimibeoxu.com/" target="_blank">mimibeoxu.com</a> và một
+                kênh
+                YouTube <strong>Mimi béo xù</strong> – nơi tôi chia sẻ mọi thứ từ học hành, mèo mỡ đến những câu chuyện
+                khó đỡ.
+            </p>
+            <a class="button-link" href="https://mimibeoxu.com/" target="_blank">Truy cập Blog</a>
+        </section>
+
+        <section>
+            <h2>Kết nối</h2>
+            <p>Nếu bạn muốn kết bạn, tâm sự, hay có một câu chuyện hay ho để tôi đưa lên podcast thì ghé ngay 👉
+                <a href="https://mimibeoxu.com/goc-tam-chuyen/" target="_blank">Góc Tám Chuyện</a>
+                – “nơi nỗi buồn đi ngủ, niềm vui lên sóng”.
+            </p>
+            <a class="button-link" href="https://mimibeoxu.com/goc-tam-chuyen/" target="_blank">Góc tám chuyện</a>
+        </section>
+
+        <section>
+            <h2>Khả năng đặc biệt</h2>
+            <p>Nghe drama 7749 tập mà vẫn tỉnh táo 🥲. Thế nên, bạn kể chuyện cỡ nào tôi cũng hứa sẽ nghe tới cùng.</p>
+        </section>
+
+        <section>
+            <h2>Ước mơ</h2>
+            <p>Ước mơ duy nhất của tôi: trở thành một Phú Bà sang chảnh, sáng cà phê chiều shopping, tối ngồi đếm tiền
+                và…
+                nghe mèo kêu “meo meo” 🐾💸.</p>
+        </section>
+    </main>
+
+    <script>
+        // Tạo bong bóng động
+        const bubblesContainer = document.querySelector('.bubbles');
+        for (let i = 0; i < 35; i++) {
+            const bubble = document.createElement('div');
+            const size = Math.random() * 80 + 40;
+            bubble.classList.add('bubble');
+            bubble.style.width = `${size}px`;
+            bubble.style.height = `${size}px`;
+            bubble.style.left = `${Math.random() * 100}%`;
+            bubble.style.animationDuration = `${12 + Math.random() * 18}s`;
+            bubblesContainer.appendChild(bubble);
+        }
+
+        // Hiệu ứng hiện section khi cuộn
+        const sections = document.querySelectorAll("section");
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                }
+            });
+        }, { threshold: 0.2 });
+
+        sections.forEach(sec => observer.observe(sec));
+    </script>
+</body>
+
+</html>
